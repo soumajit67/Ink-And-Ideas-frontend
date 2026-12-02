@@ -1,5 +1,13 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
+
+/* Light theme: warm, low-glare "paper" tones instead of near-white, easier on the eyes. */
+@theme {
+  --color-paper: #e8e4da;  /* page background */
+  --color-card: #f3f0e8;   /* cards, dialogs, forms */
+  --color-sage: #d9e2d5;   /* hero bands & footer */
+  --color-note: #efead9;   /* the little "note to self" card */
+}
 html { scroll-behavior: smooth; }
 body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
 button, a { transition: all .18s ease; }
